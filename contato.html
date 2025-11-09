@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Sofia Garbazza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1><a href="index.html">Sofia Garbazza</a></h1>
+    <nav>
+      <a href="sobre.html">Sobre mim</a>
+      <a href="Projeto.html">Projetos</a>
+      <a href="contato.html">Contato</a>
+      <a href="skills.html">Skills</a>
+      <a target="_blank" href="Sofia Garbazza Leite.pdf.pdf">Currículo</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">🌙</button>
+  </header>
+
+  <main class="contato">
+    <h2>Contato</h2>
+    <div class="contato-container">
+      <form>
+        <label>Tel</label>
+        <input type="tel" placeholder="(xx) x xxxx-xxxx" id="tel"  oninput=tel1() maxlength="14">
+        <label>Nome</label>
+        <input type="text" placeholder="Nome">
+        <label>Email</label>
+        <input type="email" placeholder="Email">
+        <label>Assunto</label>
+        <input type="text" placeholder="Assunto">
+        <label>Mensagem</label>
+        <textarea placeholder="Mensagem"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+
+      <div class="info">
+        <p>Email</p>
+        <label class="dados">sofiagarbazza@gmail.com</label>
+        <p>Telefone</p>
+        <label class="dados">+55 (31) 98380-9337</label>
+        <p><a href="https://br.linkedin.com/in/sofia-garbazza-566b82352?trk=people-guest_people_search-card">LinkedIn</a></p>
+        <label class="dados">Sofia Garbazza</label>
+        <p><a href="https://github.com/SofyCllbt">GitHub</a></p>
+        <label class="dados">SofyCllbt</label>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Sofia Garbazza Leite</p>
+  </footer>
+  <script src="javas.js"></script>
+</body>
+</html>
